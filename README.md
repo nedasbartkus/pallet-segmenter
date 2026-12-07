@@ -32,7 +32,7 @@ described below:
 You can clone, stage, and apply the latest commit of this Forklift pallet to your computer, by
 using the `forklift` tool:
 ```
-sudo -E forklift pallet switch --apply github.com/PlanktoScope/pallet-segmenter@edge
+sudo -E forklift pallet switch --apply github.com/nedasbartkus/pallet-segmenter@edge
 ```
 
 Warning: this will replace all Docker containers on your Docker host with the package deployments
@@ -44,12 +44,12 @@ If your user is [in the `docker` group](https://docs.docker.com/engine/install/l
 `sudo` with `forklift`:
 
 ```
-forklift pallet switch --apply github.com/PlanktoScope/pallet-segmenter@edge
+forklift pallet switch --apply github.com/nedasbartkus/pallet-segmenter@edge
 ```
 
 When this pallet is updated on GitHub and you want to apply the latest changes on your computer, you
 can use the same command as above (either
-`forklift pallet switch --apply github.com/PlanktoScope/pallet-segmenter@edge` or that command with
+`forklift pallet switch --apply github.com/nedasbartkus/pallet-segmenter@edge` or that command with
 `sudo -E`) to clone, stage, and apply the updated version of the pallet.
 
 #### Subsequent deployment
