@@ -1,0 +1,5 @@
+python sam2-seg.py \
+  --images ~/.local/share/planktoscope/data/img/BTS2023_S3_A2 \
+  --out results/sam2_auto \
+  --checkpoint models/sam2.1_hiera_large.pt \
+  --max-images 3
