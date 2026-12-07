@@ -1,5 +1,7 @@
 python sam2-seg.py \
   --images ~/.local/share/planktoscope/data/img/BTS2023_S3_A2 \
-  --out results/sam2_auto \
+  --out results/sam2_attempt_7 \
   --checkpoint models/sam2.1_hiera_large.pt \
-  --max-images 3
+  --max-images 1 \
+  --min-area 600 \
+  --min-contrast 50
